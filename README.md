@@ -5,7 +5,7 @@ I work on what lets small teams run like big ones: infrastructure, automation an
 #### Latest writing
 
 <!-- articles:start -->
+- [I Bought an Apartment the Week Before Starting at Orbit](https://leolem.dev/buying-an-apartment-at-25/)
 - [I Only Bring the Ideas Now](https://leolem.dev/i-only-bring-the-ideas-now/)
 - [Shipping Something That Isn't Useful, Revisited](https://leolem.dev/shipping-something-not-useful-revisited/)
-- [What Minimal Structure at Work Actually Requires](https://leolem.dev/what-minimal-structure-at-work-actually-requires/)
 <!-- articles:end -->
